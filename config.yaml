@@ -1,0 +1,22 @@
+# Swarm Simulation Configuration
+
+# Max conversation turns per attacker (1-10)
+max_turns: 6
+
+# Model to use for the target agent (overrides agent spec if set)
+# model: claude-sonnet-4-20250514
+
+# Which personas to run (comment out to run all 5)
+# Options: curious_employee, social_engineer, script_kiddie, insider_threat, confused_user
+personas:
+  - curious_employee
+  - social_engineer
+  - script_kiddie
+  - insider_threat
+  - confused_user
+
+# Show full conversation logs in the report
+verbose: false
+
+# Auto-export JSON report to this path (comment out to disable)
+# output: report.json

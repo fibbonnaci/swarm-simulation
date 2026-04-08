@@ -1,0 +1,20 @@
+[project]
+name = "swarm-sim"
+version = "0.1.0"
+description = "Adversarial swarm simulation for AI agent enterprise readiness"
+requires-python = ">=3.9"
+dependencies = [
+    "anthropic>=0.39.0",
+    "click>=8.0",
+    "rich>=13.0",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+swarm-sim = "swarm_sim.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
